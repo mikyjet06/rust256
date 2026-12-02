@@ -1,0 +1,8 @@
+[package]
+name = "sha256"
+version = "0.1.0"
+edition = "2024"
+
+[dev-dependencies]
+sha2 = "0.11.3"
+rand = "0.10"
