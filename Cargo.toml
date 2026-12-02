@@ -1,7 +1,10 @@
 [package]
-name = "sha256"
+name = "rust256"
 version = "0.1.0"
 edition = "2024"
+description = "A simple implementation of SHA256"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/mikyjet06/rust256.git"
 
 [dev-dependencies]
 sha2 = "0.11.3"
